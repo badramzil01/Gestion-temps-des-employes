@@ -1,0 +1,6 @@
+opencv-python
+firebase-admin
+pyqt5
+pygame
+numpy
+pandas

@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+
+# Firebase (SÉCURITÉ)
+firebase_key.json
+
+# OS
+.DS_Store
+Thumbs.db

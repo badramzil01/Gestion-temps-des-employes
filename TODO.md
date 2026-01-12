@@ -1,0 +1,7 @@
+- [ ] Import QCalendarWidget in manager_ui.py
+- [ ] Remove QComboBox for year, month, day and related code in EmployeeDetailUI
+- [ ] Add QCalendarWidget in the filters layout
+- [ ] Style the QCalendarWidget to match the dark theme
+- [ ] Connect calendar's selectionChanged signal to update filters and call load_data
+- [ ] Modify load_data to use selected date's year and month, set day to "Tous"
+- [ ] Remove populate_months and populate_days methods
